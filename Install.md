@@ -83,4 +83,4 @@ With SIANN now installed, you can execute SIANN and view all the available optio
 siann.py --help
 ```
 
-You are now ready to setup your database to analyze your data through SIANN (see: database construction)
+You are now ready to setup your database to analyze your data through SIANN [Database Construction](https://github.com/signaturescience/siann/wiki/Getting-Started) in the Getting Started Page
