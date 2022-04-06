@@ -3,7 +3,7 @@
 ## Overview
 Siann requires python version 2.0. It is suggested to create a conda environment with the required version of python. Once your environment is set up we suggest that you install siann through conda as well, to be sure all package requirements are ready-to go!
 
-###Install Conda
+### Install Conda
 
 You can install the latest version of Miniconda using the following commands: 
 
@@ -36,7 +36,7 @@ conda update -n base conda
 To remove your old version of conda before installation, there are instructions here:
 [conda instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html). 
 
-##Create Conda Environment for Siann 
+## Create Conda Environment for Siann 
 The 'siann' environment and python dependency can be installed with the following command: 
 ```sh
 conda create -n siann -c bioconda python=2 siann
@@ -71,7 +71,7 @@ If you are outside the virtual environment, it will show:
 Re-activate the siann environment before you proceed with this documentation.
 
 
-##Install Siann via Conda
+## Install Siann via Conda
 
 with your siann environment activated, you can install siann through conda: 
 ```sh
