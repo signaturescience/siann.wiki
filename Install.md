@@ -83,4 +83,4 @@ With SIANN now installed, you can execute SIANN and view all the available optio
 siann.py --help
 ```
 
-You are now ready to setup your database to analyze your data through SIANN 
+You are now ready to setup your database to analyze your data through SIANN (see: database construction)
