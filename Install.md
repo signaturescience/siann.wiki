@@ -1,7 +1,7 @@
 # Install
 
 ## Overview
-Siann requires python version 2.0. It is suggested to create a conda environment with the required version of python. Once your environment is set up we suggest that you install siann through conda as well, to be sure all package requirements are ready-to go!
+SIANN requires python version 2.0. It is suggested to create a conda environment with the required version of python. Once your environment is set up we suggest that you install SIANN through conda as well, to be sure all package requirements are ready-to go!
 
 ### Install Conda
 
@@ -36,21 +36,21 @@ conda update -n base conda
 To remove your old version of conda before installation, there are instructions here:
 [conda instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html). 
 
-## Create Conda Environment for Siann 
+## Create Conda Environment for SIANN
 The 'siann' environment and python dependency can be installed with the following command: 
 ```sh
 conda create -n siann -c bioconda python=2 siann
 ``` 
 
-You can activate and deactivate this environment by following the commands below. This can be executed from any directory. It is important to make sure you have activated the _siann_ environment every time you start a new session for running siann. For now, practice turning it on and off.
+You can activate and deactivate this environment by following the commands below. This can be executed from any directory. It is important to make sure you have activated the _siann_ environment every time you start a new session for running SIANN. For now, practice turning it on and off.
 
-Activate the siann virtual environment: 
+Activate the SIANN virtual environment: 
 
 ```sh
 conda activate siann
 ```
 
-If you are inside the siann virtual environment, it will show:
+If you are inside the SIANN virtual environment, it will show:
 
 ```sh
 (siann)[user@localhost ~]$
@@ -68,17 +68,17 @@ If you are outside the virtual environment, it will show:
 [user@localhost ~]$
 ```
 
-Re-activate the siann environment before you proceed with this documentation.
+Re-activate the SIANN environment before you proceed with this documentation.
 
 
-## Install Siann via Conda
+## Install SIANNvia Conda
 
-with your siann environment activated, you can install siann through conda: 
+with your SIANN environment activated, you can install SIANN through conda: 
 ```sh
 conda install -c bioconda siann
 ```
 
-With siann now installed, you can execute siann and view all the available options with the following command:
+With SIANN now installed, you can execute SIANN and view all the available options with the following command:
 ```sh
 siann.py --help
 ```
