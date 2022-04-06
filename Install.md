@@ -71,7 +71,7 @@ If you are outside the virtual environment, it will show:
 Re-activate the SIANN environment before you proceed with this documentation.
 
 
-## Install SIANNvia Conda
+## Install SIANN via Conda
 
 with your SIANN environment activated, you can install SIANN through conda: 
 ```sh
@@ -82,3 +82,5 @@ With SIANN now installed, you can execute SIANN and view all the available optio
 ```sh
 siann.py --help
 ```
+
+You are now ready to setup your database to analyze your data through SIANN 
