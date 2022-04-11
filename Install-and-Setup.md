@@ -1,7 +1,7 @@
 # Install
 
 ## Overview
-SIANN requires python version 2.0. It is suggested to create a conda environment with the required version of python. Once your environment is set up we suggest that you install SIANN through conda as well, to be sure all package requirements are ready-to go!
+It is suggested to install SIANN through conda to be sure all package requirements and dependencies are ready-to-go! Since SIANN requires python version 2.0., it is recommended to first create a conda environment with this required version of python. Once your conda environment is set up and activated it installing SIANN is quick and simple. First, lets make sure you have conda set up and ready for installation.  
 
 ### Conda Install
 
