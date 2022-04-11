@@ -82,5 +82,31 @@ With SIANN now installed, you can execute SIANN and view all the available optio
 ```sh
 siann.py --help
 ```
+```
+usage: siann.py [-h] [-d DB] [-t THREADS] [-p PAIRED] [--report] [--reads_out]
+                [--keep_sam] -r READS --out OUT [-v]
+
+usage: %prog [options] input output
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -d DB, --db DB        database of reference genomes to use
+  -t THREADS, --threads THREADS
+                        number of threads to use for alignment (all by
+                        default)
+  -p PAIRED, --paired PAIRED
+                        second set of reads in pair (if any)
+  --report              turn off the generation of a report
+  --reads_out           turn on the output of species- and strain-specific
+                        reads
+  --keep_sam            retain the aligned reads in SAM format
+  -r READS, --reads READS
+                        Set of reads (FASTQ/FASTA) to be processed
+  --out OUT             Prefix for output files
+  -v, --version         print version
+
+Please contact git@signaturescience.com with questions about this tool (C)
+2020, Signature Science, LLC
+```
 
 You are now ready to setup your database to analyze your data through SIANN [Database Construction](https://github.com/signaturescience/siann/wiki/Getting-Started) in the Getting Started Page
